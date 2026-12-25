@@ -35,6 +35,23 @@
 
 选图和回退规则见[双版编辑说明](skills/personal-tech-weekly/references/editions.md)。本项目的 MIT 许可不涵盖外链素材。
 
+### 工作流程与周报示例
+
+下面的流程图概括了探索版和实践版的生成路径。实践版会先得到需求或明确授权，再把受限的通用技术类别转换为公开查询词。会话原文只在本地处理，不会作为 GitHub 搜索请求发送出去。
+
+<p align="center">
+  <img src="docs/images/workflow.svg" alt="Personal Tech Weekly 双版周报流程图" width="920">
+</p>
+
+以下两张图来自本项目 2026-12-21 的脱敏试读成稿，用于展示排版和信息密度。它们不是运行时生成的固定模板，也不包含私人会话正文。
+
+<p align="center">
+  <img src="docs/images/exploration-preview.png" alt="探索版周报示例，展示项目目录、重点推荐和项目图文卡片" width="48%">
+  <img src="docs/images/practice-preview.png" alt="实践版周报示例，展示按需求筛选、项目说明和最小实践" width="48%">
+</p>
+
+截图中的项目图片仍由周报按原仓库固定提交外链加载。README 只提供示例截图，不主张这些上游素材归本项目所有。具体图片来源、原图地址和许可证链接以周报正文为准，项目自身代码许可仍见 [MIT](LICENSE)。
+
 ## 一分钟离线体验
 
 使用可信的 Python 3.12+，自述匹配另需 Node.js（已测 24）。只用标准库和内置模块，无需 pip、npm、GitHub 令牌、额外 API 或模型。下面命令从解压目录运行。Windows 可将 python 换为 py -3，macOS 或 Linux 常用 python3。
