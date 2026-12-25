@@ -1,0 +1,6 @@
+interface:
+  display_name: "实践增补匹配（实验）"
+  short_description: "按自述或经授权的会话匹配公开项目，支持合成演示"
+  default_prompt: "$codex-progress-review 请演示离线自述匹配，只用合成数据。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "个人技术周报"
+  short_description: "探索开源项目，按需增补实践方案，支持编号展开、评估和反馈"
+  default_prompt: "$personal-tech-weekly 请预览本周探索版，附本周遗珠和按需增补入口。不读对话，不归档，不安装。"
+
+policy:
+  allow_implicit_invocation: false
